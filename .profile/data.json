@@ -1,5 +1,5 @@
 {
- "key": "be2f9617",
+ "key": "9bef14f6",
  "stars": 1,
  "contributions": 136,
  "repos": 22,
@@ -125,9 +125,13 @@
    {
     "c": 1,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
